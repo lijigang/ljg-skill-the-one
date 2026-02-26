@@ -1,0 +1,18 @@
+{
+  "name": "ljg-the-one",
+  "description": "First-principles essence extraction with visual HTML card output",
+  "owner": {
+    "name": "lijigang"
+  },
+  "metadata": {
+    "description": "Extracts the essential formula (The One) from books, concepts, or ideas. Decomposes phenomena into core mechanics, formalizes them into a minimal formula (≤5 variables), identifies boundary conditions through falsification, and generates a themed Bento-grid HTML card.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ljg-the-one",
+      "source": "./",
+      "description": "Use /ljg-the-one with a book name, concept, or idea to extract its essential formula and generate a visual card"
+    }
+  ]
+}
